@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/mark-mywords/static/css/main.acc7bd8f.css",
+    "main.js": "/mark-mywords/static/js/main.ab8fcdf1.js",
+    "static/js/453.3f8f6230.chunk.js": "/mark-mywords/static/js/453.3f8f6230.chunk.js",
+    "static/media/logo.png": "/mark-mywords/static/media/logo.52280b53615af6a522ab.png",
+    "index.html": "/mark-mywords/index.html",
+    "main.acc7bd8f.css.map": "/mark-mywords/static/css/main.acc7bd8f.css.map",
+    "main.ab8fcdf1.js.map": "/mark-mywords/static/js/main.ab8fcdf1.js.map",
+    "453.3f8f6230.chunk.js.map": "/mark-mywords/static/js/453.3f8f6230.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.acc7bd8f.css",
+    "static/js/main.ab8fcdf1.js"
+  ]
+}
